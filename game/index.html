@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>EMBER SKIFF — catch the gold, dodge the red</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0b0a1e;
+    overflow: hidden;
+    font-family: "Trebuchet MS", Verdana, Geneva, sans-serif;
+  }
+  #stage {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at 50% 120%, #2a1250 0%, #0b0a1e 65%);
+  }
+  canvas {
+    display: block;
+    background: #0b0a1e;
+    box-shadow: 0 0 60px rgba(255, 170, 40, 0.12), 0 0 0 1px rgba(255, 210, 90, 0.18);
+  }
+  #hint {
+    position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: rgba(255, 235, 190, 0.55); font-size: 12px; letter-spacing: 1px;
+    pointer-events: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="960" height="540"></canvas></div>
+<div id="hint">ARROWS / WASD / MOUSE — MOVE &nbsp;·&nbsp; R — INSTANT RESTART &nbsp;·&nbsp; M — SOUND &nbsp;·&nbsp; P — PAUSE</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
